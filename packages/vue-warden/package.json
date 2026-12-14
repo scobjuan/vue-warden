@@ -3,7 +3,11 @@
   "version": "0.1.1",
   "description": "Declarative, backend-driven access control for Vue 3: hide, disable or block pages, components and inputs without writing conditionals.",
   "license": "MIT",
-  "author": "Juan A. Escobar <scobjuan@gmail.com>",
+  "author": {
+    "name": "Juan A. Escobar",
+    "email": "scobjuan@gmail.com",
+    "url": "https://juescobare.com"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/scobjuan/vue-warden.git",

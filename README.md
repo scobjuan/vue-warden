@@ -158,6 +158,10 @@ pnpm screenshots               # regenerate docs/images
 Contributors and automated agents: read [`AGENTS.md`](./AGENTS.md) and
 [`.agents/RULES.md`](./.agents/RULES.md) first.
 
+## Author
+
+Made by [Juan Escobar](https://juescobare.com).
+
 ## License
 
 [MIT](./LICENSE)
