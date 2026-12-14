@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.2](https://github.com/scobjuan/vue-warden/compare/vue-warden-v0.1.1...vue-warden-v0.1.2) (2026-12-14)
+
+
+### Bug Fixes
+
+* **package:** link the author website from the npm page ([#7](https://github.com/scobjuan/vue-warden/issues/7)) ([4291121](https://github.com/scobjuan/vue-warden/commit/4291121695427487b3e8854420afe2ae44f1d7ab))
+
 ## [0.1.1](https://github.com/scobjuan/vue-warden/compare/vue-warden-v0.1.0...vue-warden-v0.1.1) (2026-11-07)
 
 
