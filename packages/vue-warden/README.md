@@ -26,4 +26,4 @@ app.use(router).use(
 Full documentation, backend contract, examples and screenshots:
 https://github.com/scobjuan/vue-warden
 
-MIT
+Made by [Juan Escobar](https://juescobare.com). MIT license.
