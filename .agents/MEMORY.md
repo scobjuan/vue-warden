@@ -1,15 +1,16 @@
 # Project memory (max 250 lines, prune every session)
 
-Updated: 2026-11-07
+Updated: 2026-12-14
 
 ## Current state (max 20)
 
-- `vue-warden@0.1.1` published on npm (repo is public) via release-please + GitHub Actions.
+- `vue-warden@0.1.2` published on npm (repo is public) via release-please + GitHub Actions.
 - Package in `packages/vue-warden`: core, guard, components, directive, composable.
 - 196 unit tests, 25 Playwright e2e on `examples/vite-vue`; CI green on `main`.
 - Examples: vite-vue (e2e target), quasar, vuetify, nuxt (SSR); only vite-vue has e2e.
 - Publishing uses npm trusted publishing (OIDC, workflow `release.yml`); no npm token exists.
 - Releases: merge conventional commits to `main`, then merge the release-please PR.
+- release-please runs with the owner's fine-grained PAT in secret `RELEASE_TOKEN` (renewed 2026-12-14, one year).
 
 ## Direction / next steps (max 20)
 
@@ -58,6 +59,8 @@ Updated: 2026-11-07
 - npm rejects provenance from private repos; the repo must stay public.
 - npm registry views lag a minute after publish (a `0.0.0-stage` stub is normal).
 - The trusted publisher must be validated by one real publish within 48h of configuring it.
+- Release failing with "Bad credentials" means `RELEASE_TOKEN` expired: the owner regenerates the PAT (only this repo; Contents, Pull requests and Issues read/write), updates the secret, then re-run the failed run.
+- `origin` uses SSH and this machine has no GitHub SSH key: fetch and push over HTTPS with `git -c credential.helper='!gh auth git-credential'`.
 - Examples consume the built `dist` of the package: run `pnpm build` first.
 - Test pitfalls: `<Warden>` unmounts children when denied (query them outside it); a revocation test must not deny the other routes too.
 - eslint-plugin-prettier + `no-confusing-void-expression`: use braces in arrow callbacks.
@@ -69,3 +72,4 @@ Updated: 2026-11-07
 - 2026-11-07 Core, guard/plugin, components/directive/composable with unit tests.
 - 2026-11-07 Examples (4), Playwright e2e + screenshots, README and docs, CI and release workflows.
 - 2026-11-07 First release 0.1.0 published; 0.1.1 validated OIDC trusted publishing; `NPM_TOKEN` removed.
+- 2026-12-14 0.1.2: `author.url` and both READMEs link the author website (https://juescobare.com).
